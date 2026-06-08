@@ -1,4 +1,4 @@
-# Análise de Desempenho Comercial e Faturamento: E-commerce Olist 🚀
+# Análise de Desempenho Comercial e Faturamento: E-commerce Olist
 
 Este projeto consiste em uma análise exploratória de dados (EDA) focada em inteligência de negócios (Business Intelligence), utilizando a base de dados pública de e-commerce da Olist (Brazilian E-Commerce Public Dataset). O objetivo principal foi analisar o desempenho comercial, faturamento, sazonalidade e comportamento geográfico dos consumidores de ponta a ponta.
 
@@ -6,7 +6,7 @@ O projeto foi totalmente desenvolvido utilizando o **Google Colab**, permitindo 
 
 ---
 
-## 📌 Contexto e Problema de Negócio
+## Contexto e Problema de Negócio
 
 No ambiente altamente competitivo do e-commerce, compreender de onde vem o faturamento, qual o perfil de gastos por região e como os eventos sazonais impactam as vendas é vital para o planejamento estratégico, marketing e logística de uma empresa.
 
@@ -14,7 +14,7 @@ Para responder a essas perguntas de negócio, este projeto unificou dados relaci
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas Utilizadas
+## Tecnologias e Ferramentas Utilizadas
 
 * **Linguagem:** Python 3
 * **Manipulação e Tratamento de Dados:** Pandas, NumPy
@@ -24,7 +24,7 @@ Para responder a essas perguntas de negócio, este projeto unificou dados relaci
 
 ---
 
-## 🧭 Estrutura do Projeto e Pipeline de Dados
+## Estrutura do Projeto e Pipeline de Dados
 
 O notebook está estruturado seguindo as melhores práticas de Ciência de Dados:
 
@@ -36,7 +36,7 @@ O notebook está estruturado seguindo as melhores práticas de Ciência de Dados
 
 ---
 
-## 💡 Principais Insights de Negócio
+## Principais Insights de Negócio
 
 ### 1. O Paradoxo do Faturamento vs. Ticket Médio (Análise Geográfica)
 * **Volume no Sudeste:** São Paulo (SP) domina de forma esmagadora o volume de pedidos e o faturamento bruto total, seguido por Rio de Janeiro (RJ) e Minas Gerais (MG).
@@ -48,7 +48,7 @@ O notebook está estruturado seguindo as melhores práticas de Ciência de Dados
 
 ---
 
-## 💡 Recomendações Acionáveis para o Negócio
+## Recomendações Acionáveis para o Negócio
 
 Com base nos dados coletados, sugerem-se as seguintes ações estratégicas:
 
@@ -58,7 +58,7 @@ Com base nos dados coletados, sugerem-se as seguintes ações estratégicas:
 
 ---
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projeto
 
 1. Faça o download da base de dados no Kaggle: *Brazilian E-Commerce Public Dataset by Olist*.
 2. Faça o upload do arquivo compactado `DatasetEcommerce.zip` para uma pasta de sua escolha no seu Google Drive.
